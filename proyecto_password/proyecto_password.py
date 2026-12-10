@@ -20,7 +20,7 @@ if longitud < 6 or longitud > 8:
     errores = errores + 1
 else:
     if password[0] not in "12345":
-        print("Error en el carácter 1", end=" ")
+        print("Error en el carácter 1", end=" ") #Mis compañeros de clase me explicaron end=" " para concatenar los errores
         errores = errores + 1
 
     if password[1] not in "abcdefghijklmnñopqrstuvwxyz":
