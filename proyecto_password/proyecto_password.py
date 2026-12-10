@@ -19,35 +19,35 @@ if longitud < 6 or longitud > 8:
     errores = errores + 1
 else:
     if password[0] not in "12345":
-        print("Error en el carácter 1")
+        print("Error en el carácter 1", end=" ")
         errores = errores + 1
 
     if password[1] not in "abcdefghijklmnñopqrstuvwxyz":
-        print("Error en el carácter 2")
+        print("Error en el carácter 2", end=" ")
         errores = errores + 1
 
     if password[2] not in "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ":
-        print("Error en el carácter 3")
+        print("Error en el carácter 3", end=" ")
         errores = errores + 1
 
     if password[3] not in "*_@":
-        print("Error en el carácter 4")
+        print("Error en el carácter 4", end=" ")
         errores = errores + 1
 
     if password[4] not in "abcdefghijklmnñopqrstuvwxyz":
-        print("Error en el carácter 5")
+        print("Error en el carácter 5", end=" ")
         errores = errores + 1
 
     if password[5] not in "6789":
-        print("Error en el carácter 6")
+        print("Error en el carácter 6", end=" ")
         errores = errores + 1
 
     if longitud >= 7 and password[6] not in "&/#":
-        print("Error en el carácter 7")
+        print("Error en el carácter 7", end=" ")
         errores = errores + 1
 
     if longitud == 8 and password[7] not in "012345":
-        print("Error en el carácter 8")
+        print("Error en el carácter 8", end=" ")
         errores = errores + 1
 
 if errores == 0:
