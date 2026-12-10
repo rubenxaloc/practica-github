@@ -16,6 +16,7 @@ errores = 0
 
 if longitud < 6 or longitud > 8:
     print("Error, el password tiene una longitud de " + str(longitud) + " caracteres y no cumple los requisitos")
+                                                    #La función de str(longitud) me la proporcionó la IA
     errores = errores + 1
 else:
     if password[0] not in "12345":
